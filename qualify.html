@@ -890,6 +890,8 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
 
   // ===== Inquiry modal =====
   var INQ_URL='https://parity-inquiry.robschraderca.workers.dev/';
+  // Meta click and browser ids, so the server Lead ties back to the ad even after the fbclid leaves the URL.
+  function ck(n){var m=document.cookie.match('(?:^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[1]):undefined}
   document.addEventListener('DOMContentLoaded',function(){
   var ov=$('inqOverlay');
   function inqOpen(){
@@ -916,7 +918,7 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
     var eid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Date.now())+Math.random();
     fetch(INQ_URL,{method:'POST',headers:{'Content-Type':'application/json'},
       body:JSON.stringify({name:name,email:email,phone:phone,address:addr,
-        scenario:window.__scen||null,page:location.href,event_id:eid})})
+        scenario:window.__scen||null,page:location.href,event_id:eid,fbc:ck('_fbc'),fbp:ck('_fbp')})})
     .then(function(r){ if(!r.ok) throw new Error('http '+r.status); return r.json(); })
     .then(function(){
       if(window.fbq)fbq('track','Lead',{},{eventID:eid});
