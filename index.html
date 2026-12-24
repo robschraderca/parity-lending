@@ -149,7 +149,7 @@ footer .logo img{height:30px}
   -webkit-mask-image:radial-gradient(76% 62% at 50% 32%,#000,transparent 78%);
 }
 .hero .wrap{position:relative; z-index:2}
-.hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:center}
+.hero-grid{display:grid; grid-template-columns:1fr; gap:56px; align-items:center; max-width:820px}
 @media(max-width:980px){.hero-grid{grid-template-columns:1fr; gap:44px} .hero{padding:72px 0 64px}}
 .hero h1 span.br{display:block}
 .hero-sub{font-size:1.18rem; max-width:56ch; color:var(--muted); margin-bottom:30px}
@@ -428,7 +428,7 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
     <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
     <div class="nav-links"><a href="index.html" class="on">Home</a><a href="programs.html" class="">Programs</a><a href="faq.html" class="">FAQ</a><a href="contact.html" class="">Contact</a></div>
     <div class="nav-cta">
-      <a class="btn btn-primary" href="qualify.html">Check My Numbers</a>
+      <a class="btn btn-primary" href="dscr.html">Check My Numbers</a>
     </div>
   </div>
 </nav>
@@ -443,7 +443,7 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
         debt-to-income ratio. If the lease covers the payment, you have a deal, whether it's
         your second door or your twenty-second.</p>
         <div class="btn-row rv">
-          <a class="btn btn-primary btn-lg" href="qualify.html">Check my numbers &rarr;</a>
+          <a class="btn btn-primary btn-lg" href="dscr.html">Check my numbers &rarr;</a>
           </div>
         <div class="trust rv">
           <div><svg class="ck" width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6.2 11.8 2.5 8.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> No tax returns or W-2s</div>
@@ -453,48 +453,6 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
         </div>
       </div>
 
-      <div class="panel rv" id="calc-panel">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px">
-          <div>
-            <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:1.06rem">Does the deal pencil?</div>
-            <div style="font-size:.83rem;color:var(--dim)">Move the numbers. Watch the ratio.</div>
-          </div>
-          <span class="tag tag-acc">Live</span>
-        </div>
-
-        <div class="field">
-          <label for="h_rent">Monthly market rent</label>
-          <input type="number" id="h_rent" value="2400" min="0" step="50">
-        </div>
-        <div class="grid g2" style="gap:14px">
-          <div class="field">
-            <label for="h_price">Price / value</label>
-            <input type="number" id="h_price" value="320000" min="0" step="5000">
-          </div>
-          <div class="field">
-            <label for="h_down">Down payment</label>
-            <select id="h_down">
-              <option value="20">20% down (80% LTV)</option>
-              <option value="25" selected>25% down (75% LTV)</option>
-              <option value="30">30% down (70% LTV)</option>
-              <option value="35">35% down (65% LTV)</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="readout" style="padding-top:10px;padding-bottom:14px;border-top:1px solid var(--line)">
-          <div class="lbl">Estimated DSCR</div>
-          <div class="val mono" id="h_dscr">-</div>
-          <div class="verdict" id="h_verdict">&nbsp;</div>
-        </div>
-        <div class="rows">
-          <div class="row"><span>Loan amount</span><b class="mono" id="h_loan">-</b></div>
-          <div class="row"><span>Illustrative rate</span><b class="mono" id="h_rate">-</b></div>
-          <div class="row"><span>Est. monthly PITIA</span><b class="mono" id="h_pitia">-</b></div>
-          <div class="row"><span>Est. monthly cash flow</span><b class="mono" id="h_cf">-</b></div>
-        </div>
-        <div class="assump" id="h_assump"></div>
-      </div>
     </div>
   </div>
 </section>
@@ -825,7 +783,7 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
       <a href="tel:+18884350314"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M5 4h3.5l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L16 14l4 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>(888) 435-0314</a>
     </div>
     <div class="btn-row" style="margin-top:28px">
-      <a class="btn btn-primary btn-lg" href="qualify.html">Run my scenario &rarr;</a>
+      <a class="btn btn-primary btn-lg" href="dscr.html">Run my scenario &rarr;</a>
       <a class="btn btn-outline-w btn-lg" href="programs.html">See loan programs</a>
     </div>
   </div>
@@ -839,7 +797,7 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
         <p style="max-width:34ch;font-size:.9rem">DSCR Lending for Real Estate Investors. Rental-income qualified financing for
         1-4 unit residential investment property.</p>
       </div>
-      <div><h4>Site</h4><ul><li><a href="index.html">Home</a></li><li><a href="programs.html">Programs</a></li><li><a href="qualify.html">Check My Numbers</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Site</h4><ul><li><a href="index.html">Home</a></li><li><a href="programs.html">Programs</a></li><li><a href="dscr.html">Check My Numbers</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
       <div><h4>Programs</h4><ul>
         <li><a href="programs.html#purchase">Purchase</a></li>
         <li><a href="programs.html#rateterm">Rate and term refinance</a></li>
@@ -857,7 +815,7 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
     <div class="legal">
       <p>This is not a commitment to lend. Programs, rates, and terms are subject to change without notice. All loans are subject to credit approval and property appraisal. Business-purpose loans for non-owner-occupied investment property only.</p>
       <p>Rates shown are illustrative examples as of July 2026 for discussion purposes only. They are not an offer, quote, rate lock, or commitment to lend. Your actual rate depends on credit, LTV, DSCR, property type, occupancy, loan amount, state, and market conditions at the time of lock.</p>
-      <p>Calculators and eligibility indicators on this site are educational estimates. They do not price a loan,
+      <p>Eligibility indicators on this site are educational estimates. They do not price a loan,
       do not constitute underwriting, and do not guarantee eligibility or terms. Nothing on this site is legal,
       tax, accounting, or investment advice. Consult your own professionals before acquiring or financing
       investment property.</p>
@@ -875,56 +833,6 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
       io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -40px'});
   document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(Math.min(i%4,3)*70)+'ms';io.observe(el)});
   setTimeout(function(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){el.style.transition='none';el.classList.add('in')})},1500);
-})();
-
-(function(){
-  var f=function(id){return document.getElementById(id)};
-  var rent=f('h_rent'),price=f('h_price'),down=f('h_down');
-  if(!rent) return;
-  var money=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
-
-  function rateFor(ltv,dscr){
-    var r = ltv<=70?6.125 : ltv<=75?6.25 : 6.49;      // base by LTV
-    if(dscr>=1.5) r+=0; else if(dscr>=1.25) r+=0.10;
-    else if(dscr>=1.0) r+=0.30; else if(dscr>=0.80) r+=0.60; else r+=1.00;
-    return r;
-  }
-  function pmt(P,annual,yrs){
-    var i=annual/100/12,n=yrs*12;
-    if(i===0) return P/n;
-    return P*i/(1-Math.pow(1+i,-n));
-  }
-  function calc(){
-    var R=+rent.value||0, V=+price.value||0, d=+down.value;
-    var ltv=100-d, L=V*ltv/100;
-    var tax=V*0.011/12, ins=V*0.0055/12;
-    // rate depends on dscr, dscr depends on rate -> two passes converge fine
-    var r=rateFor(ltv,1.15), pitia=0, dscr=0;
-    for(var k=0;k<4;k++){
-      pitia=pmt(L,r,30)+tax+ins;
-      dscr= pitia>0 ? R/pitia : 0;
-      r=rateFor(ltv,dscr);
-    }
-    f('h_loan').textContent=money(L);
-    f('h_rate').textContent=r.toFixed(3)+'%';
-    f('h_pitia').textContent=money(pitia)+'/mo';
-    var cf=R-pitia;
-    var cfEl=f('h_cf');
-    cfEl.textContent=(cf<0?'-':'')+money(Math.abs(cf))+'/mo';
-    cfEl.className='mono '+(cf>=0?'ok':'bad');
-
-    var dEl=f('h_dscr'), vEl=f('h_verdict');
-    dEl.textContent=dscr.toFixed(2);
-    if(dscr>=1.25){dEl.className='val mono ok';vEl.className='verdict ok';vEl.textContent='Strong, best pricing tier';}
-    else if(dscr>=1.0){dEl.className='val mono ok';vEl.className='verdict ok';vEl.textContent='Qualifies, standard tier';}
-    else if(dscr>=0.80){dEl.className='val mono warn';vEl.className='verdict warn';vEl.textContent='Workable, reduced LTV tier';}
-    else {dEl.className='val mono bad';vEl.className='verdict bad';vEl.textContent='Needs restructuring: more down or no-ratio';}
-
-    f('h_assump').textContent='Assumes 30-year fixed, taxes at 1.1% and insurance at 0.55% of value per year, '
-      +'no HOA. Rate is an illustrative example as of July 2026, not a quote or commitment to lend.';
-  }
-  [rent,price,down].forEach(function(el){el.addEventListener('input',calc);el.addEventListener('change',calc)});
-  calc();
 })();
 </script>
 </body>

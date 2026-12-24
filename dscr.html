@@ -256,7 +256,7 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
         <!-- 7: CONTACT -->
         <div class="stepq" data-s="7">
           <h2>Where should we send your DSCR breakdown?</h2>
-          <p class="qsub">We'll run your scenario &mdash; payment, rent needed, cash flow and ratio &mdash; and send it to you. No credit pull.</p>
+          <p class="qsub">A loan officer reviews your numbers and gets back to you. No credit pull.</p>
           <div class="field">
             <label for="w_name">Your name</label>
             <input type="text" id="w_name" autocomplete="name" placeholder="First and last name">
@@ -396,37 +396,16 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
     show(cur+1);
   });
 
-  function rateFor(ltv,dscr){
-    var r=ltv<=70?6.125:ltv<=75?6.25:6.49;
-    if(dscr>=1.5)r+=0;else if(dscr>=1.25)r+=0.10;
-    else if(dscr>=1.0)r+=0.30;else if(dscr>=0.80)r+=0.60;else r+=1.00;
-    return r;
-  }
-  function pmt(P,annual,yrs){
-    var i=annual/100/12,n=yrs*12;
-    if(i===0)return P/n;
-    return P*i/(1-Math.pow(1+i,-n));
-  }
+  // The person's own numbers only. No rate, payment, ratio or cash flow is worked out (Dec 24 2026).
   function scenario(){
     var v=+$('w_price').value||0;
     var rGross=+$('w_rent').value||0;
     var isSTR=S.ptype==='Short-term rental';
-    var r0=isSTR?rGross*0.8:rGross;
     var d=+$('w_down').value||25;
     var ltv=100-d,L=v*ltv/100;
-    var tax=v*0.011/12,ins=v*0.0055/12;
-    var rate=rateFor(ltv,1.15),pitia=0,dscr=0;
-    for(var k=0;k<4;k++){
-      pitia=pmt(L,rate,30)+tax+ins;
-      dscr=pitia>0?r0/pitia:0;
-      rate=rateFor(ltv,dscr);
-    }
-    var resMonths=L>2500000?12:(L>1500000?6:3);
     return {goal:S.goal,ptype:S.ptype,fico:S.fico,ficoN:S.ficoN,time:S.time,vest:S.vest,
       price:v,rent:rGross,downPct:d,ltv:ltv,loan:Math.round(L),
-      downPayment:Math.round(v*d/100),hoa:0,
-      dscr:+dscr.toFixed(2),rate:+rate.toFixed(3),pitia:Math.round(pitia),
-      cashFlow:Math.round(r0-pitia),resMonths:resMonths,isSTR:isSTR};
+      downPayment:Math.round(v*d/100),hoa:0,isSTR:isSTR};
   }
 
   function submit(){
