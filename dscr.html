@@ -3,283 +3,259 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DSCR Home Investor Loans | Parity Lending</title>
-<meta name="description" content="Buy or refinance rental property without tax returns or W-2s. DSCR loans qualify on the rent. 20%+ down, 620+ credit, SFR, condos and 2-4 units. See if you qualify.">
+<title>Rental property loan details</title>
 <meta name="robots" content="noindex,follow">
-<meta name="theme-color" content="#16224A">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --red:#D43426; --red-d:#B32A1E; --navy:#101A35; --navy-d:#0A1128; --navy-l:#1A3796; --navy-bg:#16224A;
+  --accent:#D43426; --accent-d:#B32A1E; --ink:#101A35; --ink-d:#0A1128;
   --lgray:#EBECEF; --off:#F9F9F9; --line:#E6E8EE; --line2:#D3D7E1;
-  --text:var(--navy); --body:#505979; --muted:#5A6485; --dim:#8A93A8;
-  --r:14px; --max:1140px;
+  --body:#505979; --muted:#5A6485; --dim:#8A93A8;
+  --head:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+  --text:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
   --sh:0 1px 2px rgba(16,26,53,.05), 0 8px 24px -12px rgba(16,26,53,.14);
   --sh-l:0 4px 10px rgba(16,26,53,.07), 0 24px 54px -18px rgba(16,26,53,.28);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--off);color:var(--body);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16.5px;line-height:1.65;letter-spacing:-.004em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,svg{max-width:100%}
-h1,h2,h3{font-family:'Sora',sans-serif;color:var(--navy);letter-spacing:-.02em;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--off);color:var(--body);font-family:var(--text);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%}
+h1,h2{font-family:var(--head);color:var(--ink);letter-spacing:-.02em;margin:0}
+[hidden]{display:none!important}
 
-/* NAV */
 .nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
-.nav-in{max-width:var(--max);margin:0 auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
-.nav-in img{height:25px;display:block}
-.nav-phone{display:inline-flex;align-items:center;gap:8px;color:var(--navy);text-decoration:none;font-weight:700;font-size:.94rem;white-space:nowrap}
-.nav-phone:hover{color:var(--red)}
-@media(max-width:600px){.nav-in{padding:10px 14px}.nav-in img{height:21px}.nav-phone{font-size:.85rem;background:var(--red);color:#fff;padding:8px 13px;border-radius:8px}.nav-phone:hover{color:#fff;background:var(--red-d)}}
+.nav-in{max-width:1140px;margin:0 auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.nav-in img{height:27px;display:block}
+.nav-word{font-family:var(--head);font-weight:800;color:var(--ink);font-size:1.1rem}
+.nav-phone{color:var(--ink);text-decoration:none;font-weight:700;font-size:.94rem;white-space:nowrap}
+.nav-phone:hover{color:var(--accent)}
+@media(max-width:600px){.nav-in{padding:10px 14px}.nav-in img{height:22px}.nav-phone{font-size:.85rem;background:var(--accent);color:#fff;padding:8px 13px;border-radius:8px}}
 
-/* INTRO + WIZARD SECTION (form-first) */
-.wizsec{padding:34px 18px 64px;background:
-  radial-gradient(900px 420px at 85% -10%, rgba(212,52,38,.06), transparent 60%),
-  radial-gradient(800px 400px at 0% 0%, rgba(26,55,150,.06), transparent 55%), var(--off)}
+.wizsec{padding:34px 18px 54px}
 .wizwrap{max-width:760px;margin:0 auto}
 .intro{text-align:center;margin-bottom:22px}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line2);color:var(--red);padding:7px 16px;border-radius:50px;font-size:.7rem;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;margin-bottom:14px;box-shadow:var(--sh)}
-.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(212,52,38,.15)}
-.intro h1{font-size:clamp(1.55rem,4.6vw,2.4rem);font-weight:800;line-height:1.15;margin-bottom:8px}
-.intro h1 em{font-style:normal;color:var(--red)}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line2);color:var(--accent);padding:7px 16px;border-radius:50px;font-size:.7rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:14px;box-shadow:var(--sh)}
+.intro h1{font-size:clamp(1.55rem,4.6vw,2.3rem);font-weight:800;line-height:1.15;margin-bottom:8px}
+.intro h1 em{font-style:normal;color:var(--accent)}
 .intro p{margin:0 auto;max-width:56ch;font-size:.98rem;color:var(--muted)}
-@media(max-width:600px){.intro{margin-bottom:16px}.intro p{font-size:.9rem}}
 
-/* PANEL / WIZARD (Check My Numbers layout) */
 .panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--sh-l)}
 @media(max-width:600px){.panel{padding:20px 16px;border-radius:14px}}
 .wiz-bar{height:4px;background:var(--lgray);border-radius:100px;overflow:hidden;margin-bottom:12px}
-.wiz-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--navy),var(--red));transition:width .35s cubic-bezier(.4,0,.2,1)}
-.wiz-meta{display:flex;justify-content:space-between;font-size:.8rem;color:var(--dim);margin-bottom:22px;letter-spacing:.03em}
-.stepq{display:none;animation:fade .35s ease}
-.stepq.on{display:block}
+.wiz-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ink),var(--accent));transition:width .35s}
+.wiz-meta{display:flex;justify-content:space-between;font-size:.8rem;color:var(--dim);margin-bottom:22px}
+.stepq{display:none}
+.stepq.on{display:block;animation:fade .3s ease}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.stepq h2{font-size:clamp(1.3rem,3vw,1.75rem);margin-bottom:.3em}
+.stepq h2{font-size:clamp(1.3rem,3vw,1.7rem);margin-bottom:.3em}
 .stepq .qsub{color:var(--muted);margin:0 0 22px;font-size:.96rem}
 .opts{display:grid;gap:10px;margin-bottom:8px}
 .opts.two{grid-template-columns:1fr 1fr}
+.opts.three{grid-template-columns:1fr 1fr 1fr}
+.opts.three .opt{justify-content:center;padding:13px 10px}
 @media(max-width:560px){.opts.two{grid-template-columns:1fr}}
-.opt{display:flex;align-items:center;gap:14px;padding:15px 17px;border:1px solid var(--line2);border-radius:10px;background:#fff;cursor:pointer;transition:.15s;font-weight:550;text-align:left;color:var(--navy);font-family:'Inter',sans-serif;font-size:.96rem;width:100%}
-.opt:hover{border-color:var(--red);background:rgba(212,52,38,.035);transform:translateX(3px)}
-.opt.sel{border-color:var(--red);background:rgba(212,52,38,.06);box-shadow:0 0 0 3px rgba(212,52,38,.1)}
-.opt .oi{width:30px;height:30px;border-radius:7px;background:var(--off);display:grid;place-items:center;flex:none;font-size:.82rem;color:var(--red);font-weight:700;border:1px solid var(--line)}
+.opt{display:flex;align-items:center;gap:14px;padding:15px 17px;border:1px solid var(--line2);border-radius:10px;background:#fff;cursor:pointer;transition:.15s;font-weight:550;text-align:left;color:var(--ink);font-family:var(--text);font-size:.96rem;width:100%}
+.opt:hover{border-color:var(--accent)}
+.opt.sel{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 14%,transparent)}
+.opt .oi{width:30px;height:30px;border-radius:7px;background:var(--off);display:grid;place-items:center;flex:none;font-size:.8rem;color:var(--accent);font-weight:700;border:1px solid var(--line)}
 .opt small{display:block;color:var(--dim);font-weight:400;font-size:.83rem;margin-top:2px}
 .numgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:560px){.numgrid{grid-template-columns:1fr;gap:0}}
 .field{margin-bottom:14px}
-.field label{display:block;font-size:.71rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
-.field input,.field select{width:100%;padding:12px 14px;border:1px solid var(--line2);border-radius:9px;font-size:1rem;font-family:'Inter',sans-serif;color:var(--navy);background:#fff;min-height:47px;appearance:none;-webkit-appearance:none}
-.field select{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1l5 5 5-5' stroke='%23101A35' stroke-width='1.7' fill='none' stroke-linecap='round'/></svg>");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
-.field input:focus,.field select:focus{outline:none;border-color:var(--navy)}
+.field label{display:block;font-size:.71rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+.field input[type=text],.field input[type=tel],.field input[type=email],.field select{width:100%;padding:12px 14px;border:1px solid var(--line2);border-radius:9px;font-size:1rem;font-family:var(--text);color:var(--ink);background:#fff;min-height:47px}
+.field input:focus,.field select:focus{outline:none;border-color:var(--ink)}
+.field input:disabled{background:var(--off);color:var(--dim)}
 .field .hint{font-size:.78rem;color:var(--dim);margin-top:6px}
+.field label.ns{display:inline-flex;align-items:center;gap:7px;font-size:.84rem;color:var(--muted);margin-top:7px;cursor:pointer;text-transform:none;letter-spacing:0;font-weight:500}
+.ns input{width:17px;height:17px;accent-color:var(--accent)}
 .wiz-nav{display:flex;justify-content:space-between;gap:12px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:9px;font-weight:650;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.18s ease;text-decoration:none!important;font-family:'Inter',sans-serif;white-space:nowrap}
-.btn-primary{background:var(--red);color:#fff!important;box-shadow:0 6px 18px -6px rgba(212,52,38,.5)}
-.btn-primary:hover{background:var(--red-d);transform:translateY(-2px)}
-.btn-primary:disabled{background:var(--dim);cursor:not-allowed;box-shadow:none;transform:none}
-.btn-ghost{background:#fff;color:var(--navy)!important;border-color:var(--line2)}
-.btn-ghost:hover{border-color:var(--navy)}
-.werr{display:none;background:#FDF0EF;border:1px solid #F3C2BC;color:var(--red-d);font-size:.87rem;border-radius:9px;padding:10px 13px;margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;border-radius:9px;font-weight:650;font-size:.95rem;border:1px solid transparent;cursor:pointer;font-family:var(--text);white-space:nowrap}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-d)}
+.btn-primary:disabled{background:var(--dim);cursor:not-allowed}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line2)}
+.werr{display:none;background:#FDF0EF;border:1px solid #F3C2BC;color:#9c2318;font-size:.87rem;border-radius:9px;padding:10px 13px;margin:12px 0 0}
 .werr.show{display:block}
 .wtrust{font-size:.76rem;color:var(--dim);text-align:center;margin-top:14px}
-.underpanel{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:18px;font-size:.78rem;color:var(--dim)}
-.underpanel span{display:inline-flex;align-items:center;gap:6px}
-/* success */
 .wdone{text-align:center;padding:26px 6px 14px}
-.wdone .big{width:70px;height:70px;border-radius:50%;background:var(--navy);display:inline-flex;align-items:center;justify-content:center;margin-bottom:20px}
+.wdone .big{width:70px;height:70px;border-radius:50%;background:var(--ink);display:inline-flex;align-items:center;justify-content:center;margin-bottom:20px}
 .wdone h2{font-size:1.4rem;margin-bottom:10px}
-.wdone p{font-size:.95rem;color:var(--body);margin:0 0 14px}
+.wdone p{font-size:.95rem;margin:0 0 14px}
 .wdone .call{font-size:.86rem;color:var(--dim)}
-.wdone .call a{color:var(--red);font-weight:700;text-decoration:none}
-
-/* BELOW-FOLD SECTIONS */
-section{padding:70px 22px}
-.wrap{max-width:var(--max);margin:0 auto}
-.slabel{font-size:.72rem;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
-.stitle{font-size:clamp(1.5rem,3vw,2.05rem);font-weight:800;line-height:1.2;margin-bottom:12px}
-.ssub{font-size:1.03rem;color:var(--muted);max-width:640px}
-.band{background:linear-gradient(160deg,var(--navy-d),var(--navy-bg));color:#fff;text-align:center;padding:80px 22px}
-.band .slabel{color:rgba(255,255,255,.6)}
-.band h2{color:#fff;font-size:clamp(1.5rem,3.4vw,2.15rem);font-weight:800;line-height:1.2;max-width:760px;margin:0 auto 18px}
-.band h2 em{font-style:normal;color:#E8564A}
-.band p{color:rgba(255,255,255,.82);font-size:1.04rem;max-width:640px;margin:0 auto 26px}
-.bandpill{display:inline-flex;gap:0;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:14px 26px;margin-bottom:30px;font-family:'Sora',sans-serif;font-weight:600;font-size:.88rem;letter-spacing:.5px;color:#fff;flex-wrap:wrap;justify-content:center}
-.bandpill span{padding:0 16px;white-space:nowrap}
-.bandpill span+span{border-left:1px solid rgba(255,255,255,.18)}
-@media(max-width:620px){.bandpill{gap:8px;padding:14px 12px}.bandpill span+span{border-left:none}}
-.bg2{background:#fff}
-.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
-.bcard{background:var(--off);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:var(--r);padding:25px 23px;transition:all .25s}
-.bcard:hover{transform:translateY(-3px);box-shadow:var(--sh)}
-.bcard h3{font-size:1.03rem;font-weight:700;margin-bottom:8px}
-.bcard p{font-size:.91rem;color:var(--muted);line-height:1.65;margin:0}
-.ccard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--red);border-radius:var(--r);box-shadow:var(--sh);max-width:620px;margin:0 auto;padding:30px 32px;text-align:center}
-.ccard img{height:29px;margin-bottom:12px}
-.ccard .t{font-size:.8rem;color:var(--red);font-weight:700;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:10px}
-.ccard a{display:block;color:var(--navy);text-decoration:none;font-size:.95rem;font-weight:600;margin:2px 0}
-.ccard a:hover{color:var(--red)}
-.ccard .addr{font-size:.8rem;color:var(--dim);margin-top:8px;line-height:1.5}
-.legal{font-size:.72rem;line-height:1.7;color:var(--dim);max-width:740px;margin:32px auto 0;text-align:center;padding-top:22px;border-top:1px solid var(--line)}
-@media(max-width:960px){.bgrid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:620px){section{padding:50px 16px}.bgrid{grid-template-columns:1fr;gap:14px}.band{padding:58px 16px}.ccard{padding:26px 20px}}
+.wdone .call a{color:var(--accent);font-weight:700;text-decoration:none}
+.foot{max-width:760px;margin:0 auto;padding:0 18px 50px;text-align:center}
+.ccard{background:#fff;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:14px;box-shadow:var(--sh);padding:26px 24px}
+.ccard img{height:30px;margin-bottom:10px}
+.ccard .who{font-weight:700;color:var(--ink)}
+.ccard a{display:block;color:var(--ink);text-decoration:none;font-size:.95rem;font-weight:600;margin:2px 0}
+.ccard .addr{font-size:.8rem;color:var(--dim);margin-top:8px}
+.legal{font-size:.72rem;line-height:1.7;color:var(--dim);margin:26px auto 0}
+.dry{background:#FFF8E1;border:1px solid #E9D48A;color:#5b4a00;font-size:.82rem;padding:9px 14px;text-align:center}
+.drybox{text-align:left;background:#0e1730;color:#d7e0ff;font:12px/1.5 ui-monospace,Menlo,monospace;border-radius:10px;padding:14px;margin-top:18px;white-space:pre-wrap;word-break:break-word}
 </style>
-<!-- Meta Pixel -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window,document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1710267053528341');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel -->
 </head>
 <body>
 
+<div class="dry" id="dryBar" hidden></div>
+
 <nav class="nav">
   <div class="nav-in">
-    <img src="data:image/png;base64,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" alt="Parity Lending">
-    <a class="nav-phone" href="tel:8884350314"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M14.5 11.4v2a1.3 1.3 0 0 1-1.44 1.33 13.2 13.2 0 0 1-5.75-2.05 13 13 0 0 1-4-4A13.2 13.2 0 0 1 1.27 2.9 1.3 1.3 0 0 1 2.6 1.5h2a1.3 1.3 0 0 1 1.3 1.12c.08.62.24 1.23.45 1.82a1.3 1.3 0 0 1-.3 1.37l-.84.85a10.4 10.4 0 0 0 4 4l.84-.85a1.3 1.3 0 0 1 1.38-.29c.58.21 1.2.36 1.82.45a1.3 1.3 0 0 1 1.12 1.32Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>(888)&nbsp;435-0314</a>
+    <span id="navLogo"></span>
+    <a class="nav-phone" id="navPhone" hidden></a>
   </div>
 </nav>
 
 <div class="wizsec">
   <div class="wizwrap">
     <div class="intro">
-      <div class="eyebrow"><span class="dot"></span>DSCR Home Investor Loans &middot; No credit pull</div>
-      <h1>Buy rental property <em>without tax returns or W-2s.</em></h1>
-      <p>Answer six quick questions. A loan officer reviews your numbers and gets back to you.</p>
+      <div class="eyebrow" id="bEyebrow"></div>
+      <h1 id="bH1"></h1>
+      <p id="bSub"></p>
     </div>
 
     <div class="panel" id="wizPanel">
       <div id="wformview">
-        <div class="wiz-bar"><i id="bar" style="width:14%"></i></div>
-        <div class="wiz-meta"><span id="stepLbl">Step 1 of 7</span><span id="stepName">Your goal</span></div>
+        <div class="wiz-bar"><i id="bar"></i></div>
+        <div class="wiz-meta"><span id="stepLbl"></span><span id="stepName"></span></div>
 
-        <!-- 1 -->
+        <!-- 1 goal -->
         <div class="stepq on" data-s="1">
-          <h2>What are you trying to do?</h2>
-          <p class="qsub">This sets the leverage cap.</p>
+          <h2>What is the goal?</h2>
+          <p class="qsub">The next questions change with this answer.</p>
           <div class="opts">
-            <button type="button" class="opt" data-k="goal" data-v="Purchase"><span class="oi">01</span><span>Buy a rental property<small>Acquisition, up to 80% LTV</small></span></button>
-            <button type="button" class="opt" data-k="goal" data-v="Rate &amp; term refinance"><span class="oi">02</span><span>Refinance an existing loan<small>Better structure on a property you own</small></span></button>
-            <button type="button" class="opt" data-k="goal" data-v="Cash-out refinance"><span class="oi">03</span><span>Pull cash out of a property I own<small>Put trapped equity to work</small></span></button>
+            <button type="button" class="opt" data-k="goal" data-v="buy"><span class="oi">01</span><span>Buy a rental property<small>A new purchase</small></span></button>
+            <button type="button" class="opt" data-k="goal" data-v="refi"><span class="oi">02</span><span>Refinance a loan on a rental<small>Pay off the current loan, including hard money</small></span></button>
+            <button type="button" class="opt" data-k="goal" data-v="cash"><span class="oi">03</span><span>Take cash out of a rental<small>Use the equity in a property already owned</small></span></button>
           </div>
         </div>
 
-        <!-- 2 -->
+        <!-- 2 property type -->
         <div class="stepq" data-s="2">
           <h2>What kind of property?</h2>
-          <p class="qsub">Property type affects the maximum LTV.</p>
-          <div class="opts two">
-            <button type="button" class="opt" data-k="ptype" data-v="Single-family rental"><span class="oi">&#9679;</span><span>Single-family<small>Detached or attached</small></span></button>
-            <button type="button" class="opt" data-k="ptype" data-v="2-4 unit"><span class="oi">&#9679;</span><span>2-4 unit<small>Duplex, triplex, fourplex</small></span></button>
-            <button type="button" class="opt" data-k="ptype" data-v="Condo / townhome"><span class="oi">&#9679;</span><span>Condo / townhome<small>Warrantable</small></span></button>
-            <button type="button" class="opt" data-k="ptype" data-v="Short-term rental"><span class="oi">&#9679;</span><span>Short-term rental<small>Airbnb / VRBO / mid-term</small></span></button>
-          </div>
-        </div>
-
-        <!-- 3 -->
-        <div class="stepq" data-s="3">
-          <h2>The numbers</h2>
-          <p class="qsub">Estimates are fine. We confirm the real numbers with you.</p>
-          <div class="numgrid">
-            <div class="field">
-              <label for="w_price">Purchase price or current value</label>
-              <input type="number" id="w_price" value="320000" min="0" step="5000">
-            </div>
-            <div class="field">
-              <label for="w_rent">Gross monthly rent</label>
-              <input type="number" id="w_rent" value="2400" min="0" step="50">
-              <div class="hint">Actual lease, or expected market rent if vacant</div>
-            </div>
-          </div>
+          <p class="qsub">Property type changes the most that can be borrowed.</p>
           <div class="field">
-            <label for="w_down" id="downLbl">Down payment / equity</label>
-            <select id="w_down">
-              <option value="20">20% (80% LTV)</option>
-              <option value="25" selected>25% (75% LTV)</option>
-              <option value="30">30% (70% LTV)</option>
-              <option value="35">35% (65% LTV)</option>
-              <option value="40">40% (60% LTV)</option>
+            <label for="f_ptype">Property type</label>
+            <select id="f_ptype">
+              <option value="">Choose one</option>
+              <option>Single family</option>
+              <option>Duplex (2 units)</option>
+              <option>Triplex (3 units)</option>
+              <option>Fourplex (4 units)</option>
+              <option>Condo</option>
+              <option>Townhouse</option>
+              <option>Short term rental (Airbnb, VRBO)</option>
             </select>
           </div>
         </div>
 
-        <!-- 4 -->
+        <!-- 3 numbers, by goal -->
+        <div class="stepq" data-s="3">
+          <h2>The numbers</h2>
+          <p class="qsub">Estimates are fine. The real numbers get confirmed later.</p>
+
+          <div data-goal="buy">
+            <div class="numgrid">
+              <div class="field"><label for="f_price">Purchase price</label><input type="text" inputmode="numeric" id="f_price" data-money placeholder="$"></div>
+              <div class="field"><label for="f_down">Down payment</label>
+                <select id="f_down">
+                  <option value="">Choose one</option>
+                  <option value="20">20%</option><option value="25">25%</option><option value="30">30%</option>
+                  <option value="35">35%</option><option value="40">40%</option><option value="50">50% or more</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div data-goal="refi cash">
+            <div class="numgrid">
+              <div class="field"><label for="f_value">Property value today</label><input type="text" inputmode="numeric" id="f_value" data-money placeholder="$"></div>
+              <div class="field"><label for="f_balance">Balance owed on the loan</label><input type="text" inputmode="numeric" id="f_balance" data-money placeholder="$">
+                <div class="hint" data-goal="cash">Enter 0 if it is owned free and clear</div></div>
+            </div>
+          </div>
+
+          <div data-goal="cash">
+            <div class="field"><label for="f_cash">Cash wanted</label><input type="text" inputmode="numeric" id="f_cash" data-money placeholder="$"></div>
+          </div>
+
+          <div class="field"><label for="f_rent" id="rentLbl">Monthly rent</label><input type="text" inputmode="numeric" id="f_rent" data-money placeholder="$">
+            <div class="hint">The lease amount, or expected market rent if it is vacant</div></div>
+
+          <div data-goal="refi">
+            <div class="field"><label for="f_mat_m">When is the current loan due? (optional)</label>
+              <div class="numgrid">
+                <select id="f_mat_m" aria-label="Month the loan is due"><option value="">Month</option></select>
+                <select id="f_mat_y" aria-label="Year the loan is due"><option value="">Year</option></select>
+              </div>
+              <div class="hint">Matters most for hard money and bridge loans</div></div>
+          </div>
+        </div>
+
+        <!-- 4 costs -->
         <div class="stepq" data-s="4">
-          <h2>Roughly where is your credit?</h2>
-          <p class="qsub">An estimate is fine. Nothing here pulls your credit.</p>
-          <div class="opts two">
-            <button type="button" class="opt" data-k="fico" data-v="760+" data-n="770"><span class="oi">A+</span><span>760 or higher<small>Excellent</small></span></button>
-            <button type="button" class="opt" data-k="fico" data-v="740-759" data-n="748"><span class="oi">A</span><span>740-759<small>Strong</small></span></button>
-            <button type="button" class="opt" data-k="fico" data-v="720-739" data-n="728"><span class="oi">B+</span><span>720-739<small>Good</small></span></button>
-            <button type="button" class="opt" data-k="fico" data-v="700-719" data-n="708"><span class="oi">B</span><span>700-719<small>Solid</small></span></button>
-            <button type="button" class="opt" data-k="fico" data-v="680-699" data-n="688"><span class="oi">C+</span><span>680-699<small>Workable</small></span></button>
-            <button type="button" class="opt" data-k="fico" data-v="660-679" data-n="668"><span class="oi">C</span><span>660-679<small>Qualifies</small></span></button>
-            <button type="button" class="opt" data-k="fico" data-v="620-659" data-n="640"><span class="oi">D</span><span>620-659<small>Program floor</small></span></button>
-            <button type="button" class="opt" data-k="fico" data-v="Below 620 / unsure" data-n="600"><span class="oi">?</span><span>Below 620 or not sure<small>Let's talk through options</small></span></button>
+          <h2>Taxes, insurance and HOA</h2>
+          <p class="qsub">These go into the payment. Check "Not sure" on any that are unknown.</p>
+          <div class="numgrid">
+            <div class="field"><label for="f_tax">Property taxes per year</label><input type="text" inputmode="numeric" id="f_tax" data-money placeholder="$">
+              <label class="ns"><input type="checkbox" data-ns="f_tax"> Not sure</label></div>
+            <div class="field"><label for="f_ins">Insurance per year</label><input type="text" inputmode="numeric" id="f_ins" data-money placeholder="$">
+              <label class="ns"><input type="checkbox" data-ns="f_ins"> Not sure</label></div>
           </div>
+          <div class="field"><label>Is there an HOA?</label>
+            <div class="opts three">
+              <button type="button" class="opt" data-k="hoa" data-v="yes" data-stay><span>Yes</span></button>
+              <button type="button" class="opt" data-k="hoa" data-v="no" data-stay><span>No</span></button>
+              <button type="button" class="opt" data-k="hoa" data-v="unsure" data-stay><span>Not sure</span></button>
+            </div>
+          </div>
+          <div class="field" id="hoaAmt" hidden><label for="f_hoa">HOA dues per month</label><input type="text" inputmode="numeric" id="f_hoa" data-money placeholder="$"></div>
         </div>
 
-        <!-- 5 -->
+        <!-- 5 credit -->
         <div class="stepq" data-s="5">
-          <h2>How soon do you need to close?</h2>
-          <p class="qsub">Timeline changes what we prioritize on the file.</p>
-          <div class="opts">
-            <button type="button" class="opt" data-k="time" data-v="ASAP - under contract or bridge maturing"><span class="oi">&#9889;</span><span>As fast as possible<small>Under contract, or a bridge loan is maturing</small></span></button>
-            <button type="button" class="opt" data-k="time" data-v="30-60 days"><span class="oi">&#128197;</span><span>Next 30-60 days<small>Actively working on it</small></span></button>
-            <button type="button" class="opt" data-k="time" data-v="60-90 days"><span class="oi">&#128197;</span><span>60-90 days<small>Planning ahead</small></span></button>
-            <button type="button" class="opt" data-k="time" data-v="Just researching"><span class="oi">&#128269;</span><span>Just researching<small>Learning how the numbers work</small></span></button>
+          <h2>Roughly where is the credit score?</h2>
+          <p class="qsub">An estimate is fine. Nothing here pulls credit.</p>
+          <div class="opts two">
+            <button type="button" class="opt" data-k="fico" data-v="760 or higher" data-n="770"><span class="oi">A+</span><span>760 or higher</span></button>
+            <button type="button" class="opt" data-k="fico" data-v="740 to 759" data-n="748"><span class="oi">A</span><span>740 to 759</span></button>
+            <button type="button" class="opt" data-k="fico" data-v="720 to 739" data-n="728"><span class="oi">B+</span><span>720 to 739</span></button>
+            <button type="button" class="opt" data-k="fico" data-v="700 to 719" data-n="708"><span class="oi">B</span><span>700 to 719</span></button>
+            <button type="button" class="opt" data-k="fico" data-v="680 to 699" data-n="688"><span class="oi">C+</span><span>680 to 699</span></button>
+            <button type="button" class="opt" data-k="fico" data-v="660 to 679" data-n="668"><span class="oi">C</span><span>660 to 679</span></button>
+            <button type="button" class="opt" data-k="fico" data-v="620 to 659" data-n="640"><span class="oi">D</span><span>620 to 659</span></button>
+            <button type="button" class="opt" data-k="fico" data-v="Below 620 or not sure" data-n="0"><span class="oi">?</span><span>Below 620 or not sure</span></button>
           </div>
         </div>
 
-        <!-- 6 -->
+        <!-- 6 title -->
         <div class="stepq" data-s="6">
-          <h2>How will you take title?</h2>
-          <p class="qsub">Last question. Then tell us how to reach you.</p>
+          <h2 id="vestQ">How is title held?</h2>
+          <p class="qsub">Last question before the contact details.</p>
           <div class="opts">
-            <button type="button" class="opt" data-k="vest" data-v="LLC or entity"><span class="oi">&#127970;</span><span>In an LLC or other entity<small>Standard for DSCR, personal guarantee applies</small></span></button>
-            <button type="button" class="opt" data-k="vest" data-v="Personal name"><span class="oi">&#128100;</span><span>In my personal name<small>Also permitted</small></span></button>
-            <button type="button" class="opt" data-k="vest" data-v="Not sure yet"><span class="oi">?</span><span>Haven't decided<small>We can walk through the trade-offs</small></span></button>
+            <button type="button" class="opt" data-k="vest" data-v="LLC or entity"><span class="oi">&#127970;</span><span>In an LLC or other entity</span></button>
+            <button type="button" class="opt" data-k="vest" data-v="Personal name"><span class="oi">&#128100;</span><span>In a personal name</span></button>
+            <button type="button" class="opt" data-k="vest" data-v="Not sure yet"><span class="oi">?</span><span>Not sure yet</span></button>
           </div>
         </div>
 
-        <!-- 7: CONTACT -->
+        <!-- 7 contact -->
         <div class="stepq" data-s="7">
-          <h2>Where should we reach you?</h2>
-          <p class="qsub">A loan officer reviews your numbers and gets back to you. No credit pull.</p>
-          <div class="field">
-            <label for="w_name">Your name</label>
-            <input type="text" id="w_name" autocomplete="name" placeholder="First and last name">
+          <h2>Where should the numbers go?</h2>
+          <p class="qsub" id="contactSub"></p>
+          <div class="numgrid">
+            <div class="field"><label for="f_first">First name</label><input type="text" id="f_first" autocomplete="given-name"></div>
+            <div class="field"><label for="f_last">Last name</label><input type="text" id="f_last" autocomplete="family-name"></div>
           </div>
           <div class="numgrid">
-            <div class="field">
-              <label for="w_phone">Phone</label>
-              <input type="tel" id="w_phone" inputmode="tel" autocomplete="tel" placeholder="(555) 123-4567">
-            </div>
-            <div class="field">
-              <label for="w_email">Email</label>
-              <input type="email" id="w_email" inputmode="email" autocomplete="email" placeholder="you@email.com">
-            </div>
+            <div class="field"><label for="f_phone">Phone</label><input type="tel" id="f_phone" inputmode="tel" autocomplete="tel" placeholder="(555) 123 4567"></div>
+            <div class="field"><label for="f_email">Email</label><input type="email" id="f_email" inputmode="email" autocomplete="email" placeholder="you@email.com"></div>
           </div>
-          <div class="field">
-            <label for="w_addr">Property address</label>
-            <input type="text" id="w_addr" placeholder="Address, or city &amp; state if you're still shopping">
-          </div>
-          <div class="werr" id="werr"></div>
-          <div class="wtrust">No credit pull &nbsp;&bull;&nbsp; One lender &nbsp;&bull;&nbsp; Your info is never resold</div>
+          <div class="field"><label for="f_addr">Property address</label><input type="text" id="f_addr" autocomplete="off" placeholder="Street address, or a Zillow link"></div>
+          <div class="wtrust">No credit pull &nbsp;&bull;&nbsp; One lender &nbsp;&bull;&nbsp; Information is never resold</div>
         </div>
 
-        <div class="wiz-nav" id="navRow">
+        <div class="werr" id="werr"></div>
+        <div class="wiz-nav">
           <button type="button" class="btn btn-ghost" id="btnBack">&larr; Back</button>
           <button type="button" class="btn btn-primary" id="btnNext">Continue &rarr;</button>
         </div>
@@ -287,153 +263,356 @@ src="https://www.facebook.com/tr?id=1710267053528341&ev=PageView&noscript=1"
 
       <div class="wdone" id="wdoneview" hidden>
         <div class="big"><svg width="34" height="34" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6.2 11.8 2.5 8.1" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h2>Got it. Your numbers are in.</h2>
-        <p>A loan officer reviews them and gets back to you within one business day.</p>
-        <div class="call">Want to talk now? Call <a href="tel:8884350314">(888) 435-0314</a></div>
+        <h2 id="doneH"></h2>
+        <p id="doneP"></p>
+        <div class="call" id="doneCall"></div>
+        <div class="drybox" id="dryOut" hidden></div>
       </div>
     </div>
-
-    <div class="underpanel">
-      <span><svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6.2 11.8 2.5 8.1" stroke="#D43426" stroke-width="2.4" stroke-linecap="round"/></svg>No tax returns required</span>
-      <span><svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6.2 11.8 2.5 8.1" stroke="#D43426" stroke-width="2.4" stroke-linecap="round"/></svg>20%+ down &middot; 620+ credit</span>
-      <span><svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6.2 11.8 2.5 8.1" stroke="#D43426" stroke-width="2.4" stroke-linecap="round"/></svg>SFR &middot; condos &middot; 2-4 units</span>
-      <span><svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6.2 11.8 2.5 8.1" stroke="#D43426" stroke-width="2.4" stroke-linecap="round"/></svg>DSCR Lending Nationwide</span>
-    </div>
   </div>
 </div>
 
-<div class="band">
-  <div class="slabel">Why Parity</div>
-  <h2>You're a borrower. <em>Not a lead.</em></h2>
-  <p>Quote sites sell your number to five call lists. Here you talk to the people doing your loan: one lender, no call lists, and your information is never resold.</p>
-  <div class="bandpill"><span>ONE LENDER</span><span>NO CALL LISTS</span><span>NEVER RESOLD</span></div>
-  <div><a class="btn btn-primary" href="tel:8884350314">Call (888) 435-0314</a></div>
+<div class="foot">
+  <div class="ccard" id="ccard"></div>
+  <p class="legal" id="legal"></p>
 </div>
-
-<section class="bg2">
-  <div class="wrap">
-    <div class="slabel">Why DSCR Loans</div>
-    <h2 class="stitle">Built for real estate investors.</h2>
-    <p class="ssub">Traditional lenders underwrite your personal income. We underwrite the property.</p>
-    <div class="bgrid">
-      <div class="bcard"><h3>No income docs</h3><p>No W-2s, pay stubs or tax returns. Built for self-employed investors, 1099 earners and business owners.</p></div>
-      <div class="bcard"><h3>The property qualifies itself</h3><p>If the rental income covers the payment, you're in the conversation. That's the whole test.</p></div>
-      <div class="bcard"><h3>Purchase, refinance or cash out</h3><p>20%+ down &middot; up to 80% LTV across the board &middot; SFR, condos and 2-4 units.</p></div>
-      <div class="bcard"><h3>620+ credit welcome</h3><p>Programs for a wide range of credit profiles, not just perfect borrowers.</p></div>
-      <div class="bcard"><h3>Close in your LLC</h3><p>Vest in an LLC or your personal name. No limit on the number of financed properties you own.</p></div>
-      <div class="bcard"><h3>No DTI restrictions</h3><p>Your debt-to-income ratio doesn't matter. Stop letting DTI kill deals that cash flow.</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="ccard">
-      <img src="data:image/png;base64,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" alt="Parity Lending">
-      <div class="t">DSCR Lending Nationwide</div>
-      <a href="tel:8884350314">(888) 435-0314</a>
-      <a href="mailto:info@paritylending.com">info@paritylending.com</a>
-      <div class="addr">17341 Irvine Blvd., Suite 285<br>Tustin, CA 92780</div>
-    </div>
-    <p class="legal">Business-purpose loans for non-owner-occupied investment property only. This is not a commitment to lend, a quote, or an offer of credit. Programs, terms and conditions are subject to change without notice, and all loans are subject to full underwriting and credit approval. Any figures you submit are used only to prepare your scenario review.</p>
-  </div>
-</section>
 
 <script>
 (function(){
-  var S={goal:'',ptype:'',fico:'',ficoN:0,time:'',vest:''};
-  var cur=1, TOT=7;
-  var NAMES={1:'Your goal',2:'Property type',3:'The numbers',4:'Credit',5:'Timeline',6:'Vesting',7:'Send my numbers'};
-  var $=function(id){return document.getElementById(id)};
-  var qq=function(s){return document.querySelectorAll(s)};
-  var INQ_URL='https://parity-inquiry.robschraderca.workers.dev/';
-  // Meta click and browser ids, so the server Lead ties back to the ad even after the fbclid leaves the URL.
-  function ck(n){var m=document.cookie.match('(?:^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[1]):undefined}
+  /* ============================================================
+     ONE FORM, EVERY BRAND.
+     A new brand or a new domain is one entry in BRANDS and one line in HOSTS. Nothing else changes.
+     The questions, the branches and the names of the answers are the same for all of them.
+     ============================================================ */
+  var TRACKED_INTAKE = 'https://smartlead-reply-sender.robschraderca.workers.dev/form';
 
+  var BRANDS = {
+    parity: {
+      ready: true,
+      name: 'Parity Lending',
+      logo: 'parity-logo.png',
+      phone: '(888) 435-0314', tel: '8884350314',
+      email: 'info@paritylending.com',
+      address: '17341 Irvine Blvd., Suite 285, Tustin, CA 92780',
+      who: 'DSCR Lending Nationwide',
+      colors: { accent: '#D43426', accentD: '#B32A1E', ink: '#101A35' },
+      fontHref: 'https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap',
+      headFont: "'Sora',sans-serif",
+      title: 'DSCR Home Investor Loans | Parity Lending',
+      eyebrow: 'DSCR home investor loans · No credit pull',
+      h1: 'Buy or refinance rental property <em>without tax returns or pay stubs.</em>',
+      sub: 'Seven short steps. A loan officer reviews the numbers and gets back within one business day.',
+      contactSub: 'The numbers get reviewed and a reply comes back within one business day. No credit pull.',
+      doneH: 'Got it. The numbers are in.',
+      doneP: 'A loan officer reviews them and a reply comes back within one business day.',
+      legal: 'Business purpose loans for investment property that is not owner occupied. This is not a commitment to lend, a quote, or an offer of credit. Programs, terms and conditions are subject to change without notice, and all loans are subject to full underwriting and credit approval. Any figures submitted are used only to prepare the scenario review.',
+      pixel: '1710267053528341',
+      estimate: true,                                  // sends the answers in the handler's "scenario" shape (no calculator math)
+      inquiry: 'https://parity-inquiry.robschraderca.workers.dev/',
+      trackedAlways: false                             // the inquiry worker already writes the contact; tracked intake only on a tagged link
+    },
+    ameritrust: {
+      ready: true,
+      name: 'Ameritrust Mortgage Corporation',
+      logo: 'ameritrust-logo.png',
+      phone: '714-624-3598', tel: '7146243598',
+      email: 'MichaelM@ameritrust-mortgage.com',
+      address: '17341 Irvine Blvd., Suite 285, Tustin, CA 92780',
+      who: 'Michael McDermott, Loan Officer, NMLS 1036304',
+      colors: { accent: '#BE0B31', accentD: '#9A0928', ink: '#001F60' },
+      headFont: "'Helvetica Neue',Helvetica,Arial,sans-serif",
+      textFont: "'Helvetica Neue',Helvetica,Arial,sans-serif",
+      title: 'Rental property loan details | Ameritrust Mortgage',
+      eyebrow: 'Rental property loans · No credit pull',
+      h1: 'Send the numbers on the rental. <em>It takes about two minutes.</em>',
+      sub: 'Seven short steps. Michael McDermott reviews every one himself.',
+      contactSub: 'Michael reviews the numbers and follows up personally. No credit pull.',
+      doneH: 'Got it. Michael has the numbers.',
+      doneP: 'He reviews every file himself and follows up personally.',
+      legal: 'Equal Housing Lender. Ameritrust Mortgage Corporation NMLS 217229. This is not a commitment to lend. Programs, rates, terms, and conditions are subject to change without notice. All loans are subject to credit approval.',
+      estimate: false,                                 // no rate or payment math leaves this brand's form
+      trackedAlways: true                              // answers go to the GHL contact (Loan Details); GHL sends the alert. No inbox emails.
+    },
+    corva: {
+      ready: false,                                    // logo, phone, address, NMLS, colors, domain and where answers go are not set yet
+      name: 'Corva Lending',
+      colors: { accent: '#2B4C7E', accentD: '#203A61', ink: '#16233B' },
+      title: 'Rental property loan details | Corva Lending',
+      eyebrow: 'Rental property loans · No credit pull',
+      h1: 'Send the numbers on the rental. <em>It takes about two minutes.</em>',
+      sub: 'Seven short steps.',
+      contactSub: 'No credit pull.',
+      doneH: 'Got it.', doneP: 'A reply comes back within one business day.',
+      legal: 'This is not a commitment to lend.',
+      estimate: false, trackedAlways: true
+    }
+  };
+  var HOSTS = {
+    'paritylending.com': 'parity', 'www.paritylending.com': 'parity',
+    'apply.ameritrust-mortgagequote.com': 'ameritrust', 'ameritrust-mortgagequote.com': 'ameritrust'
+  };
+
+  var host = location.hostname.toLowerCase();
+  var LIVE = !!HOSTS[host];                 // answers are only ever sent from a listed domain
+  var qs = new URLSearchParams(location.search);
+  var brandKey = HOSTS[host] || (BRANDS[qs.get('brand')] ? qs.get('brand') : 'parity');
+  var B = BRANDS[brandKey];
+  if (!B.ready) LIVE = false;
+
+  // The tracked link: ?c=<contact id> from a reply. Kept for the visit, taken out of the address bar.
+  var REF = (function(){
+    try{
+      var c = qs.get('c');
+      if (c && /^[A-Za-z0-9]{15,30}$/.test(c)) {
+        sessionStorage.setItem('of_ref', c);
+        if (LIVE) history.replaceState(null, '', location.pathname + location.hash);
+      }
+      return sessionStorage.getItem('of_ref') || '';
+    }catch(e){ return ''; }
+  })();
+
+  var $ = function(id){ return document.getElementById(id); };
+  var qq = function(s){ return document.querySelectorAll(s); };
+
+  /* ---------- brand paint ---------- */
+  var R = document.documentElement.style;
+  R.setProperty('--accent', B.colors.accent); R.setProperty('--accent-d', B.colors.accentD); R.setProperty('--ink', B.colors.ink);
+  if (B.headFont) R.setProperty('--head', B.headFont);
+  if (B.textFont) R.setProperty('--text', B.textFont);
+  if (B.fontHref) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = B.fontHref; document.head.appendChild(l); }
+  document.title = B.title;
+  $('navLogo').innerHTML = B.logo ? '<img src="' + B.logo + '" alt="' + B.name + '">' : '<span class="nav-word">' + B.name + '</span>';
+  if (B.tel) { var np = $('navPhone'); np.hidden = false; np.href = 'tel:' + B.tel; np.textContent = B.phone; }
+  $('bEyebrow').textContent = B.eyebrow; $('bH1').innerHTML = B.h1; $('bSub').textContent = B.sub;
+  $('contactSub').textContent = B.contactSub;
+  $('doneH').textContent = B.doneH; $('doneP').textContent = B.doneP;
+  if (B.tel) $('doneCall').innerHTML = 'Want to talk now? Call <a href="tel:' + B.tel + '">' + B.phone + '</a>';
+  $('ccard').innerHTML = (B.logo ? '<img src="' + B.logo + '" alt="' + B.name + '">' : '<div class="who">' + B.name + '</div>')
+    + (B.who ? '<div class="who">' + B.who + '</div>' : '')
+    + (B.tel ? '<a href="tel:' + B.tel + '">' + B.phone + '</a>' : '')
+    + (B.email ? '<a href="mailto:' + B.email + '">' + B.email + '</a>' : '')
+    + (B.address ? '<div class="addr">' + B.address + '</div>' : '');
+  $('legal').textContent = B.legal;
+  if (!LIVE) {
+    $('dryBar').hidden = false;
+    $('dryBar').textContent = 'Preview only (' + B.name + (B.ready ? '' : ', brand details not set yet') + '). Nothing is sent from this address.';
+  }
+  if (LIVE && B.pixel) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+    s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', B.pixel); fbq('track', 'PageView');
+  }
+
+  /* ---------- the form ---------- */
+  var S = { goal:'', ptype:'', fico:'', ficoN:0, vest:'', hoa:'' };
+  var cur = 1, TOT = 7;
+  var NAMES = {1:'The goal',2:'Property type',3:'The numbers',4:'Taxes, insurance, HOA',5:'Credit',6:'Title',7:'Contact'};
+  var GOAL_LABEL = { buy:'Purchase', refi:'Refinance', cash:'Cash out refinance' };
+
+  function num(id){ var v = String($(id).value).replace(/[^0-9.]/g,''); return v === '' ? null : +v; }
+  function unsure(id){ var c = document.querySelector('[data-ns="' + id + '"]'); return !!(c && c.checked); }
+
+  // Loan due date: two pick lists, so it works the same on every phone and browser.
+  (function(){
+    var M = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    M.forEach(function(m){ $('f_mat_m').add(new Option(m, m)); });
+    var y0 = new Date().getFullYear();
+    $('f_mat_y').add(new Option('Already past due', 'Already past due'));
+    for (var y = y0; y <= y0 + 10; y++) $('f_mat_y').add(new Option(y, y));
+    $('f_mat_y').add(new Option('Later than ' + (y0 + 10), 'Later than ' + (y0 + 10)));
+  })();
+  function maturity(){
+    var m = $('f_mat_m').value, y = $('f_mat_y').value;
+    return /^\d+$/.test(y) ? (m ? m + ' ' + y : y) : y;
+  }
+  function applyGoal(){
+    qq('[data-goal]').forEach(function(el){ el.hidden = el.dataset.goal.split(' ').indexOf(S.goal) < 0; });
+    $('rentLbl').textContent = S.goal === 'buy' ? 'Expected monthly rent' : 'Monthly rent';
+    $('vestQ').textContent = S.goal === 'buy' ? 'How will title be held?' : 'How is title held?';
+  }
   function show(n){
-    cur=n;
-    qq('.stepq').forEach(function(el){el.classList.toggle('on', +el.dataset.s===n)});
-    $('bar').style.width=(n/TOT*100)+'%';
-    $('stepLbl').textContent='Step '+n+' of '+TOT;
-    $('stepName').textContent=NAMES[n];
-    $('btnBack').style.visibility = n===1 ? 'hidden' : 'visible';
-    $('btnNext').textContent = n===TOT ? 'Send my numbers →' : 'Continue →';
+    cur = n;
+    qq('.stepq').forEach(function(el){ el.classList.toggle('on', +el.dataset.s === n); });
+    $('bar').style.width = (n / TOT * 100) + '%';
+    $('stepLbl').textContent = 'Step ' + n + ' of ' + TOT;
+    $('stepName').textContent = NAMES[n];
+    $('btnBack').style.visibility = n === 1 ? 'hidden' : 'visible';
+    $('btnNext').textContent = n === TOT ? 'Send my numbers →' : 'Continue →';
     $('werr').classList.remove('show');
-    window.scrollTo({top:$('wizPanel').offsetTop-72,behavior:'smooth'});
+    if (n > 1) window.scrollTo({ top: $('wizPanel').offsetTop - 72, behavior: 'smooth' });
   }
-
-  function picked(n){
-    if(n===1)return !!S.goal; if(n===2)return !!S.ptype; if(n===4)return !!S.fico;
-    if(n===5)return !!S.time; if(n===6)return !!S.vest; return true;
-  }
-  function err(msg){var e=$('werr');e.textContent=msg;e.classList.add('show');
-    var p=document.querySelector('.stepq.on');
-    if(!p.contains(e)) p.appendChild(e);}
+  function err(msg){ var e = $('werr'); e.textContent = msg; e.classList.add('show'); return false; }
 
   qq('.opt').forEach(function(b){
-    b.addEventListener('click',function(){
-      var k=b.dataset.k;
-      b.parentNode.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel')});
+    b.addEventListener('click', function(){
+      var k = b.dataset.k;
+      b.parentNode.querySelectorAll('.opt').forEach(function(o){ o.classList.remove('sel'); });
       b.classList.add('sel');
-      S[k]=b.dataset.v.replace(/&amp;/g,'&');
-      if(k==='fico') S.ficoN=+b.dataset.n;
-      if(k==='goal'){
-        $('downLbl').textContent = S.goal==='Purchase' ? 'Down payment' : 'Equity position / target LTV';
+      S[k] = b.dataset.v;
+      if (k === 'fico') S.ficoN = +b.dataset.n;
+      if (k === 'goal') applyGoal();
+      if (k === 'hoa') {                       // Yes opens the amount; No or Not sure moves on when taxes and insurance are answered
+        $('hoaAmt').hidden = S.hoa !== 'yes';
+        $('werr').classList.remove('show');
+        if (S.hoa === 'yes') { $('f_hoa').focus(); return; }
+        $('f_hoa').value = '';
+        if (costsAnswered()) setTimeout(function(){ if (cur === 4) show(5); }, 220);
+        return;
       }
-      setTimeout(function(){ if(cur<TOT) show(cur+1); },230);
+      setTimeout(function(){ if (cur < TOT) show(cur + 1); }, 220);
     });
   });
-
-  $('btnBack').addEventListener('click',function(){ if(cur>1) show(cur-1); });
-
-  $('btnNext').addEventListener('click',function(){
-    if(cur===TOT){ submit(); return; }
-    if(!picked(cur)){ err('Pick one to continue.'); return; }
-    if(cur===3){
-      var r=+$('w_rent').value||0, v=+$('w_price').value||0;
-      if(!r||!v){ err('Enter the price and the monthly rent to continue.'); return; }
-    }
-    show(cur+1);
+  // Property type is a pick list. Picking one moves on, the same as tapping a button does.
+  $('f_ptype').addEventListener('change', function(){
+    S.ptype = this.value;
+    $('werr').classList.remove('show');
+    if (S.ptype) setTimeout(function(){ if (cur === 2) show(3); }, 220);
+  });
+  qq('[data-money]').forEach(function(inp){
+    inp.addEventListener('blur', function(){ var v = inp.value.replace(/[^0-9.]/g,''); if (v !== '') inp.value = '$' + Math.round(+v).toLocaleString('en-US'); });
+    inp.addEventListener('focus', function(){ inp.value = inp.value.replace(/[^0-9.]/g,''); });
+  });
+  qq('[data-ns]').forEach(function(c){
+    c.addEventListener('change', function(){ var i = $(c.dataset.ns); i.disabled = c.checked; if (c.checked) i.value = ''; });
   });
 
-  // The person's own numbers only. No rate, payment, ratio or cash flow is worked out (Dec 24 2026).
-  function scenario(){
-    var v=+$('w_price').value||0;
-    var rGross=+$('w_rent').value||0;
-    var isSTR=S.ptype==='Short-term rental';
-    var d=+$('w_down').value||25;
-    var ltv=100-d,L=v*ltv/100;
-    return {goal:S.goal,ptype:S.ptype,fico:S.fico,ficoN:S.ficoN,time:S.time,vest:S.vest,
-      price:v,rent:rGross,downPct:d,ltv:ltv,loan:Math.round(L),
-      downPayment:Math.round(v*d/100),hoa:0,isSTR:isSTR};
+  function costsAnswered(){
+    return (num('f_tax') !== null || unsure('f_tax')) && (num('f_ins') !== null || unsure('f_ins'));
+  }
+  function checkStep(n){
+    if (n === 1 && !S.goal) return err('Pick one to continue.');
+    if (n === 2 && !S.ptype) return err('Pick one to continue.');
+    if (n === 5 && !S.fico) return err('Pick one to continue.');
+    if (n === 6 && !S.vest) return err('Pick one to continue.');
+    if (n === 3) {
+      if (S.goal === 'buy') {
+        if (!num('f_price')) return err('Enter the purchase price.');
+        if (!$('f_down').value) return err('Choose a down payment.');
+      } else {
+        if (!num('f_value')) return err('Enter what the property is worth today.');
+        if (num('f_balance') === null) return err(S.goal === 'cash' ? 'Enter the balance owed, or 0 if it is free and clear.' : 'Enter the balance owed on the current loan.');
+        if (S.goal === 'refi' && !num('f_balance')) return err('Enter the balance owed on the current loan.');
+        if (S.goal === 'cash' && !num('f_cash')) return err('Enter how much cash is wanted.');
+      }
+      if (!num('f_rent')) return err('Enter the monthly rent.');
+      if (S.goal === 'refi' && $('f_mat_m').value && !$('f_mat_y').value) return err('Choose the year the loan is due, or clear the month.');
+    }
+    if (n === 4) {
+      var need = [['f_tax','the yearly property taxes'],['f_ins','the yearly insurance']];
+      for (var i = 0; i < need.length; i++)
+        if (num(need[i][0]) === null && !unsure(need[i][0])) return err('Enter ' + need[i][1] + ', or check Not sure.');
+      if (!S.hoa) return err('Answer the HOA question: Yes, No or Not sure.');
+      if (S.hoa === 'yes' && !num('f_hoa')) return err('Enter the monthly HOA dues.');
+    }
+    return true;
+  }
+  $('btnBack').addEventListener('click', function(){ if (cur > 1) show(cur - 1); });
+  $('btnNext').addEventListener('click', function(){
+    if (cur === TOT) return submit();
+    if (checkStep(cur)) show(cur + 1);
+  });
+
+  /* ---------- the answers, same names for every brand ---------- */
+  function answers(){
+    var buy = S.goal === 'buy';
+    var value = buy ? num('f_price') : num('f_value');
+    var bal = buy ? null : num('f_balance');
+    var cash = S.goal === 'cash' ? num('f_cash') : null;
+    var loan = buy ? Math.round(value * (100 - +$('f_down').value) / 100) : (bal || 0) + (cash || 0);
+    var cost = function(id){ return unsure(id) ? 'Not sure' : num(id); };
+    var a = {
+      brand: brandKey, source: 'one-form', ref: REF,
+      goal: GOAL_LABEL[S.goal],
+      property_type: S.ptype,
+      purchase_price: buy ? value : null,
+      down_payment_pct: buy ? +$('f_down').value : null,
+      property_value: buy ? null : value,
+      balance_owed: bal,
+      cash_out_wanted: cash,
+      loan_amount: loan,
+      monthly_rent: num('f_rent'),
+      maturity: S.goal === 'refi' ? maturity() : '',
+      taxes_yearly: cost('f_tax'), insurance_yearly: cost('f_ins'), hoa_monthly: S.hoa === 'yes' ? num('f_hoa') : (S.hoa === 'no' ? 'None' : 'Not sure'),
+      credit_score: S.fico,
+      title_held: S.vest,
+      first_name: $('f_first').value.trim(), last_name: $('f_last').value.trim(),
+      name: ($('f_first').value.trim() + ' ' + $('f_last').value.trim()).trim(), phone: $('f_phone').value.trim(),
+      email: $('f_email').value.trim(), address: $('f_addr').value.trim()
+    };
+    Object.keys(a).forEach(function(k){ if (a[k] === null || a[k] === '') delete a[k]; });
+    return a;
+  }
+
+  /* The answers in the shape the Parity form handler reads (its "scenario"). The person's own numbers only:
+     no rate, payment, DSCR, cash flow or reserves math (Rob, Dec 24 2026: no calculator estimate anywhere). */
+  function scenario(a){
+    var v = a.purchase_price || a.property_value || 0, L = a.loan_amount || 0;
+    var ltv = v ? +(L / v * 100).toFixed(1) : 0;
+    var hoa = typeof a.hoa_monthly === 'number' ? a.hoa_monthly : 0;
+    return { goal:a.goal, ptype:a.property_type, fico:a.credit_score, ficoN:S.ficoN, time:'', vest:a.title_held,
+      price:v, rent:a.monthly_rent, downPct:+(100 - ltv).toFixed(1), ltv:ltv, loan:Math.round(L), hoa:hoa,
+      balanceOwed:a.balance_owed, cashOut:a.cash_out_wanted, maturity:a.maturity,
+      taxesYearly:a.taxes_yearly, insuranceYearly:a.insurance_yearly,
+      isSTR: /^Short term rental/.test(a.property_type) };
+  }
+  function ck(n){ var m = document.cookie.match('(?:^|; )' + n + '=([^;]*)'); return m ? decodeURIComponent(m[1]) : undefined; }
+
+  /* Where one submission goes, for this brand. Returns a list of { to, body } and which one decides success. */
+  function deliveries(a){
+    var out = [];
+    var page = location.origin + location.pathname;
+    if (B.inquiry) {
+      var eid = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now()) + Math.random();
+      out.push({ to: B.inquiry, main: true, eid: eid, body: { name:a.name, email:a.email, phone:a.phone, address:a.address,
+        scenario: B.estimate ? scenario(a) : null, answers: a, ref: REF, page: page, event_id: eid, fbc: ck('_fbc'), fbp: ck('_fbp') } });
+    }
+    (B.formsubmit || []).forEach(function(addr){
+      out.push({ to: 'https://formsubmit.co/ajax/' + encodeURIComponent(addr), accept: true,
+        body: Object.assign({ _subject: 'New form lead: ' + a.name + ' (' + a.goal + ')' }, a) });
+    });
+    // With no inquiry worker, the GHL intake is the one that decides whether the person sees "Got it".
+    if (B.trackedAlways || REF) out.push({ to: TRACKED_INTAKE, main: !B.inquiry, body: a });
+    return out;
   }
 
   function submit(){
-    var name=$('w_name').value.trim(), email=$('w_email').value.trim(),
-        phone=$('w_phone').value.trim(), addr=$('w_addr').value.trim();
-    if(!name||name.length<2)return err('Please enter your name.');
-    if(phone.replace(/\D/g,'').length<10)return err('Please enter a 10-digit phone number.');
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))return err('That email address doesn’t look right.');
-    if(!addr||addr.length<5)return err('Please enter the property address, or the city and state.');
+    var a = answers();
+    if (!a.first_name) return err('Please enter a first name.');
+    if (!a.last_name) return err('Please enter a last name.');
+    if ((a.phone || '').replace(/\D/g,'').length < 10) return err('Please enter a 10 digit phone number.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(a.email || '')) return err('That email address does not look right.');
+    var isLink = /^(https?:\/\/|www\.)\S+\.\S+|zillow\.com|redfin\.com|realtor\.com/i.test(a.address || '');
+    if (!a.address || a.address.length < 8 || !(isLink || (/\d/.test(a.address) && /[A-Za-z]{2}/.test(a.address)))) return err('Please enter the street address of the property, or paste a Zillow link.');
     $('werr').classList.remove('show');
-    var btn=$('btnNext');
-    btn.disabled=true;btn.textContent='Sending…';
-    var eid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Date.now())+Math.random();
-    fetch(INQ_URL,{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({name:name,email:email,phone:phone,address:addr,
-        scenario:scenario(),page:location.href,event_id:eid,fbc:ck('_fbc'),fbp:ck('_fbp')})})
-    .then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()})
-    .then(function(){
-      if(window.fbq)fbq('track','Lead',{},{eventID:eid});
-      $('wformview').hidden=true;
-      $('wdoneview').hidden=false;
-      window.scrollTo({top:0,behavior:'smooth'});
-    })
-    .catch(function(){
-      btn.disabled=false;btn.textContent='Send my numbers →';
-      err('Something went wrong sending this. Please try again, or call (888) 435-0314.');
-    });
+    var list = deliveries(a);
+    var done = function(){ $('wformview').hidden = true; $('wdoneview').hidden = false; window.scrollTo({ top: 0, behavior: 'smooth' }); };
+
+    if (!LIVE) {     // preview: show what would go where, send nothing
+      $('dryOut').hidden = false;
+      $('dryOut').textContent = 'PREVIEW. Nothing was sent.\n\n' + (list.length ? list.map(function(d){
+        return 'WOULD POST TO ' + d.to.replace(/ajax\/.*/, 'ajax/(team inbox)') + '\n' + JSON.stringify(d.body, null, 2); }).join('\n\n')
+        : 'No destination is set for ' + B.name + ' yet.\n' + JSON.stringify(a, null, 2));
+      window.__lastDeliveries = list;
+      return done();
+    }
+    var btn = $('btnNext'); btn.disabled = true; btn.textContent = 'Sending…';
+    var post = function(d){
+      var h = { 'Content-Type': 'application/json' }; if (d.accept) h.Accept = 'application/json';
+      return fetch(d.to, { method: 'POST', keepalive: true, headers: h, body: JSON.stringify(d.body) });
+    };
+    var main = list.filter(function(d){ return d.main; })[0];
+    list.forEach(function(d){ if (d !== main) { try { post(d).catch(function(){}); } catch(e){} } });
+    if (!main) return done();
+    post(main).then(function(r){ if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function(j){ if (j && j.ok === false) throw new Error('not saved');
+        if (window.fbq) fbq('track', 'Lead', {}, { eventID: main.eid }); done(); })
+      .catch(function(){ btn.disabled = false; btn.textContent = 'Send my numbers →';
+        err('Something went wrong sending this. Please try again' + (B.phone ? ', or call ' + B.phone + '.' : '.')); });
   }
+
+  applyGoal();
+  show(1);
 })();
 </script>
 </body>
